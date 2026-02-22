@@ -1,25 +1,25 @@
 class Lazynews < Formula
   desc "A hacker news reader for the terminal"
   homepage "https://github.com/runhum/lazynews"
-  version "0.1.0"
+  version "0.2.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/runhum/lazynews/releases/download/v0.1.0/lazynews-aarch64-apple-darwin.tar.xz"
-      sha256 "555d7383eeba7adcf8796244c1593bfe69af9a252ffca96623f9c5a4e22f33d1"
+      url "https://github.com/runhum/lazynews/releases/download/v0.2.0/lazynews-aarch64-apple-darwin.tar.xz"
+      sha256 "8462ddfadadd7db96e67a22ad69692fbe8f370ffdc5d195eb63cd48136e2e50f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/runhum/lazynews/releases/download/v0.1.0/lazynews-x86_64-apple-darwin.tar.xz"
-      sha256 "d31050ea2643df4918c6bcaeff56f3b7271b0075993f31f4309ba74ab5fd9dc4"
+      url "https://github.com/runhum/lazynews/releases/download/v0.2.0/lazynews-x86_64-apple-darwin.tar.xz"
+      sha256 "3a6071f18582a15ec625333fd74e7032d18e1c6e65b61fec9dc353270381b3bb"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/runhum/lazynews/releases/download/v0.1.0/lazynews-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "943a02c55dcc9ce8b338e90be197ab67825a29b89429be58cc4da17cb2253e1d"
+      url "https://github.com/runhum/lazynews/releases/download/v0.2.0/lazynews-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "b4f9e87cdb4298793e56e8a5bc31f4887a4298c9e1dddb2d47a850147ce8c0a3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/runhum/lazynews/releases/download/v0.1.0/lazynews-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "8a83350cb742b3d5ae22b2138781a480691cd66436445dc2e87c073327cad52d"
+      url "https://github.com/runhum/lazynews/releases/download/v0.2.0/lazynews-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "f326958472e3680b3af73c3e05302f980d365b801fa83a3f694fa9e9df160de8"
     end
   end
   license "MIT"
